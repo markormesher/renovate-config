@@ -226,11 +226,15 @@
         // dependencies
         "@bufbuild/",
         "@connectrpc/",
-        "docker.io/bufbuild/buf",
         "connectrpc.com/",
+        "docker.io/bufbuild/buf",
+        "github.com/oschwald/maxminddb-golang/v2",
         "golang.org/x",
         "google.golang.org/grpc",
         "google.golang.org/protobuf",
+        "k8s.io/api",
+        "k8s.io/apimachinery",
+        "k8s.io/client-go",
         "material-symbols",
         "react"
       ],
